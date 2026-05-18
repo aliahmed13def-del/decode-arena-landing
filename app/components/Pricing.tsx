@@ -219,7 +219,7 @@ export default function Pricing() {
               style={{ textAlign: 'center' }}
             >
               <a
-                href="PASTE_MY_GUMROAD_LINK_HERE"
+                href="https://aliwave361.gumroad.com/l/teyhi"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-primary"
